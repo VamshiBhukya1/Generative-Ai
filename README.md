@@ -1,115 +1,93 @@
-AI Assignment App
+Generative AI Workshop
 
+A comprehensive workshop repository focused on exploring and implementing generative AI techniques. This project provides hands-on examples and resources to understand the fundamentals and applications of generative models.
 
-
-A simple web application built with Flask that leverages generative AI to create study assignments on user-specified topics and evaluate student submissions. Perfect for educators, students, or anyone looking to streamline learning and assessment workflows.
 🚀 Features
 
-Assignment Generation: Input a topic (e.g., "Effective Study Habits") and get a ready-to-use assignment with 3 thoughtful questions.
-AI-Powered Evaluation: Submit a student answer and receive instant feedback, a score out of 5, and a detection flag for AI-generated content.
-Responsive Design: Clean, modern UI that works on desktop and mobile devices.
-Easy Deployment: Quick setup with Flask; deploy to Heroku, Vercel, or any Python-compatible host.
-Extensible: Built-in Jinja2 templating for easy customization of outputs.
+Comprehensive Examples: Explore various generative AI models and their implementations.
 
-📋 Prerequisites
+Hands-on Projects: Engage with practical projects to solidify your understanding.
 
-Python 3.8 or higher
-pip (Python package manager)
-Basic knowledge of running a Flask app
+Resource Hub: Access curated resources and references for further learning.
 
-🛠️ Installation
+🛠 Technologies Used
 
+Python: Primary programming language for implementing AI models.
 
-Clone the Repository:
-textgit clone https://github.com/yourusername/ai-assignment-app.git
-cd ai-assignment-app
+TensorFlow / PyTorch: Deep learning frameworks for building and training models.
 
+Jupyter Notebooks: Interactive environment for running and documenting code.
 
-Create a Virtual Environment (recommended):
-textpython -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
+Flask: Web framework for deploying models as APIs.
+
+📦 Installation
+
+Clone the repository:
+
+git clone https://github.com/VamshiBhukya1/Generative-Ai.git
 
 
-Install Dependencies:
-textpip install -r requirements.txt
-Note: The requirements.txt should include:
-textFlask==2.3.3
-openai==1.3.0  # Or your preferred AI API client
+Navigate to the project directory:
+
+cd Generative-Ai
 
 
-Set Environment Variables:
-Create a .env file in the root directory:
-textOPENAI_API_KEY=your_openai_api_key_here
-FLASK_ENV=development
+Create a virtual environment:
+
+python -m venv venv
 
 
-Run the App:
-textflask run
-Open http://127.0.0.1:5000 in your browser.
+Activate the virtual environment:
+
+On Windows:
+
+.\venv\Scripts\activate
 
 
-🎯 Usage
-Generating an Assignment
+On macOS/Linux:
 
-Navigate to /generate.
-Enter a topic (e.g., "Climate Change Impacts").
-Click "Generate" to receive a set of questions.
+source venv/bin/activate
 
-Evaluating an Assignment
 
-Go to /evaluate.
-Paste the student's answer into the textarea.
-Submit for AI-driven feedback, score, and AI detection.
+Install dependencies:
 
-Example Output:
+pip install -r requirements.txt
 
-Feedback: Detailed, constructive comments.
-Score: 3.5/5 (based on relevance, depth, and originality).
-AI Generated: Yes/No (using heuristics or API checks).
+📄 Usage
 
-🤖 AI Integration
-This app uses OpenAI's GPT models (or similar) for:
+Run a Jupyter Notebook:
 
-Generation: Prompt engineering to create balanced, educational questions.
-Evaluation: Rubric-based scoring with natural language processing for feedback and plagiarism/AI detection.
+jupyter notebook
 
-Customize prompts in app.py to fine-tune behavior.
-📁 Project Structure
-textai-assignment-app/
-├── app.py              # Main Flask application
-├── templates/          # HTML templates
-│   ├── index.html
-│   ├── generate.html
-│   └── evaluate.html
-├── static/             # CSS/JS (if external)
-│   └── style.css
-├── requirements.txt    # Dependencies
-├── .env                # Environment variables (gitignored)
-└── README.md           # You're reading it!
-🧪 Testing
-Run unit tests with:
-textpip install pytest
-pytest tests/
-Note: Add a tests/ folder with sample tests for routes and AI responses.
-🔧 Contributing
 
-Fork the repo.
-Create a feature branch (git checkout -b feature/amazing-feature).
-Commit changes (git commit -m 'Add amazing feature').
-Push to the branch (git push origin feature/amazing-feature).
-Open a Pull Request.
+Open the notebook in your browser and follow the instructions.
 
-We welcome bug reports, feature requests, and pull requests! See CONTRIBUTING.md for details.
-⚠️ Limitations
+Run a Flask Application:
 
-Relies on external AI APIs (e.g., OpenAI) – costs may apply for heavy usage.
-AI detection is probabilistic; not foolproof.
-For production, add authentication, rate limiting, and error handling.
+python app.py
+
+
+Access the application at http://localhost:5000.
+
+🤝 Contributing
+
+Contributions are welcome! Please follow these steps:
+
+Fork the repository.
+
+Create a new branch (git checkout -b feature/YourFeature).
+
+Commit your changes (git commit -m 'Add YourFeature').
+
+Push to the branch (git push origin feature/YourFeature).
+
+Create a new Pull Request.
 
 📄 License
-This project is licensed under the MIT License - see the LICENSE file for details.
-🙏 Acknowledgments
 
-Built with Flask.
-AI powered by OpenAI.
-Inspired by educational tools like Duolingo and Khan Academy.
+Distributed under the MIT License. See LICENSE for more information.
+
+📬 Contact
+
+For inquiries, please reach out to 23951A66N8@iare.ac.in
+.
